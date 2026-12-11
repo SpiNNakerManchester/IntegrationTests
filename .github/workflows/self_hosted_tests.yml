@@ -45,7 +45,7 @@ jobs:
     - name: Install Python Dependencies
       id: python-install
       run: |
-        python3 -m venv pyenv
+        python3.13 -m venv pyenv
         source pyenv/bin/activate
         pip install --upgrade setuptools wheel
         pip install --upgrade pip
