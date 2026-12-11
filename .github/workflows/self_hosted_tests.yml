@@ -96,6 +96,12 @@ jobs:
         source pyenv/bin/activate
         pip install ./SpiNNUtils[test]
 
+    - name: test utils
+      id: test-utils
+      run: |
+        source pyenv/bin/activate
+        python3 -m spinn_utilities.make_tools.converter 
+
     - name: Make C Code
       id: make-c-code
       run: |
